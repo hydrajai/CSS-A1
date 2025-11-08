@@ -1,0 +1,28 @@
+h1{
+    color:red;
+}
+h2{
+    font-style: italic;
+    color: rgb(42, 230, 42);
+}
+#main{
+    text-decoration-line: underline;
+}
+ul{
+    letter-spacing:5px;
+    color: rgba(157, 99, 23, 0.989);
+}
+p{
+    font-size:larger;
+    color:rgba(149, 92, 17, 0.874);
+}
+p.thick{
+    font-size:xx-small;
+}
+p.oblique{
+    font-style: oblique;
+    font-size:medium;
+}
+a{
+    text-decoration-line: initial;
+}
